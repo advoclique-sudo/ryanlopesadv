@@ -129,6 +129,7 @@
     .situacoes .cabeca { max-width: 700px; margin-bottom: 32px; }
     .situacoes .cabeca p { color: var(--grafite); margin-top: 12px; }
     .grade-situacoes { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    @media (min-width: 900px) { .grade-situacoes { grid-template-columns: repeat(3, 1fr); } }
     .cartao { background: var(--branco); border: 1px solid var(--linha); border-radius: var(--raio); padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 10px; position: relative; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
     .cartao::after { content: ""; position: absolute; left: 0; top: 0; height: 100%; width: 4px; background: var(--ouro); opacity: 0; transition: opacity .2s ease; }
     .cartao:hover { transform: translateY(-3px); box-shadow: var(--sombra); }
